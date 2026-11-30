@@ -1,14 +1,9 @@
-# Executables
+# Build artifacts
 *.exe
+*.gcda
 
 # VScode settings
 .vscode/
 
-# Run-time profiling
-*.gcda
-
 # Not to be shared
-docs/
-unused/
-utils/
-VISION.md
+test/
