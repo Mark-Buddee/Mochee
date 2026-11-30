@@ -3,6 +3,24 @@
 
 Mochee is a UCI chess engine written just for fun in C. Mochee relies heavily on an efficient search routine, evaluating positions only on material count and static piece-square-tables. Designed and written by Buddee890, with inspiration from MisterQueen, and Stockfish.
 
+## Compiling Mochee
+
+On Unix-like systems, install GNU Make, a C compiler, and the system C/POSIX headers using your distribution's package manager. For example, on Debian-based systems:
+
+```sh
+sudo apt install build-essential
+```
+
+On Unix-like systems, it should be easy to compile Mochee directly from the source code with the included Makefile in the folder `src`. 
+
+It is recommended to run make help to see a list of make targets with corresponding descriptions.
+
+```sh
+cd src
+make help
+make release
+```
+
 ## Released to Lichess
 Mochee was released as a bot on lichess, go and check it out: https://lichess.org/@/MocheeZero
 
