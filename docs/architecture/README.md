@@ -13,13 +13,15 @@ In order of implementation, Mochee employs (or plans to employ) the following te
 - [x] Quiescent search extension
 - [x] Delta pruning
 - [x] Move ordering (hand-crafted)
+- [ ] Fail-soft alpha-beta architecture
 - [ ] Aspiration windows
+- [ ] Pondering
+- [ ] Multithreaded
 - [ ] Quiescent-search transposition table
+- [ ] Quiet-check quiescent search
 - [ ] Killer moves
 - [ ] Null move pruning
 - [ ] Futility pruning / razoring
-- [ ] Pondering
-- [ ] Multithreaded
 
 ### Evaluation
 - [x] Material count

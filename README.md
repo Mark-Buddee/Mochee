@@ -5,7 +5,8 @@ Mochee ( MO-chee ) is a UCI-compliant chess engine written just for fun in C. Mo
 
 ## Challenge Mochee
 Mochee plays as a bot on Lichess at ~2000 Elo. Play against it yourself at https://lichess.org/@/MocheeZero.
-The bot runs on a self-hosted late-2012 Mac mini with a 2.3 GHz Intel Core i7-3615QM and 8 GB of DDR3 RAM.
+
+The bot runs on a late-2012 Mac mini powered by a 2.3 GHz Intel Core i7-3615QM and 8 GB of DDR3 RAM.
 
 ## Compiling Mochee
 
@@ -24,3 +25,9 @@ cd src
 make help
 make release
 ```
+
+## Documentation
+
+- [Changelog](CHANGELOG.md)
+- [Architecture overview](docs/architecture/README.md)
+- [Motivation and roadmap](docs/motivation-and-roadmap.md)
